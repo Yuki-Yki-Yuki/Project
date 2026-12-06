@@ -1,2 +1,2 @@
-# Dont-Let-Them-In
-Computer Science 2 Project
+# Project
+Computer Science 2 Project - "Don't Let Them In"
