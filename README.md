@@ -1,1 +1,1 @@
-Place the details of the ANNEX F document here once the two of you are done (and delete this line afterward)
+[ANNEX F – Project Proposal.pdf](https://github.com/user-attachments/files/36324431/ANNEX.F.Project.Proposal.pdf)
